@@ -1,0 +1,20 @@
+[project]
+name = "agentecongemini"
+version = "0.1.0"
+description = "Agente para droguería con MySQL"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "asgiref>=3.9.1",
+    "asyncio>=3.4.3",
+    "aiomysql>=0.2.0",
+    "flask>=3.1.2",
+    "flask-cors>=6.0.1",
+    "mcp>=1.0.0",
+    "mirascope[google]>=1.0.0",
+    "pydantic>=2.0.0",
+    "python-dotenv>=1.1.1",
+    "starlette>=0.47.2",
+    "uvicorn>=0.35.0",
+    "cryptography>=3.4.8",
+]
